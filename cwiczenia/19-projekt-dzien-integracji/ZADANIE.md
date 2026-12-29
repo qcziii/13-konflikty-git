@@ -43,4 +43,4 @@ Każdy dopisał swój wpis do `CHANGELOG.md`. **Scal je do `main` w tej kolejno�
 
 ## Kiedy skończysz
 
-`check.sh`: `WYNIK: wszystkie sprawdzenia przeszły`. Omów z prowadzącym każdy merge (`git show --remerge-diff <merge>` pokaże, jak rozwiązałeś konflikty).
+`check.sh`: `WYNIK: wszystkie sprawdzenia przeszły`. Na koniec przejrzyj każdy merge: `git show --remerge-diff <merge>` pokaże, jak rozwiązałeś konflikty.
